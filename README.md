@@ -1,2 +1,3 @@
 # NLG_Study_Process
-This respository is used to record the learning material and notes for preparation for NLG project.
+
+This repository contains study materials and notes for a natural language generation (NLG) project.
